@@ -135,7 +135,7 @@
   --color-text-secondary: #333;
   --color-accent-primary: #4056a1;
   --color-accent-secondary: #D41F1E;
-  --color-overlay-primary: rgba(106, 27, 122, 0.5);
+  --color-overlay-primary: rgba(106, 27, 122, 0.75);
   --color-highlight: lemonchiffon;
   --color-hero-clean: #ffffff;
   --color-fallback: #D41F1E; /* Fallback color for glitch effect on 404 page */
