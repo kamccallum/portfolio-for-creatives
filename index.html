@@ -1,10 +1,9 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>Free Portfolio for Creatives: November 2026 Version | Holding Page</title>
-    <meta name="description" content="When writing a meta description, keep it between 140 and 160 characters so Google can display your entire message. Don’t forget to include your keyword!" />
+    <title>Kyla McCallum</title>
+    <meta name="description" content="Kyla McCallum's portfolio" />
     <meta charset="utf-8" />
-    <meta http-equiv="refresh" content="10; url=work.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="assets/branding-images/favicon.svg" />
     <link rel="icon" type="image/png" href="assets/branding-images/favicon.png" />
@@ -12,39 +11,94 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/interactive-blobs.css" />
   </head>
-  <body class="holding-page">
-    <div class="blob-container">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-    </div>
 
-    <div class="noise-overlay"></div>
-    <div class="holding-page-wrapper">
-      <div class="holding-page-inner-container">
-        <a href="work.html">
-          <figure class="holding-page-animation">
-            <img src="assets/branding-images/logo.svg" alt="Your portfolio logo" />
+  <body class="work-page" id="top">
+    <section class="hero gradient-animation">
+      <!-- Shared header -->
+      <div id="header-placeholder"></div>
+
+      <div class="hero-headline-wrapper flex-row">
+        <div class="one-half">
+        <figure id="image-wrapper">
+            <img id="image" src="./assets/hero-random/6215.png" alt="Cacti and succulents" />
           </figure>
-          <h1 class="holding-page-title">Hi! Welcome to my site!</h1>
-        </a>
       </div>
+        <div class="one-half">
+          <p class="hero-headline" style="font-size: 2rem; font-family: var(--font-family-heading); line-height: 1.2;">
+          Hi! My name is Kyla (she/her). I am a librarian, designer, and communications professional based in Vancouver, Canada. 
+          </p>
+        </div>
+        
+      </div>
+      <footer class="hero-footer">
+        <ul class="hero-footer-navigation">
+          <li class="nav-branding-item">
+            <!-- Update with your real Instagram link -->
+            <a href="https://www.linkedin.com/in/kyla-mccallum-b8b133196/" class="nav-link-primary" target="_blank">LinkedIn</a>
+          </li>
+          <li class="nav-branding-item">
+            <!-- Update with your real email address -->
+            <a href="mailto:ky.mccall307@gmail.com" class="nav-link-primary">Email</a>
+          </li>
+        </ul>
+      </footer>
+    </section>
 
-      <div class="holding-page-footer">
-        <p class="holding-page-copyright">
-          &copy;
-          <span id="copyright-years">2020-</span>
-          . Hand crafted with
-          <span class="heart">❤</span>
-          by James Neufeld.
-        </p>
-        <script>
-          document.getElementById("copyright-years").textContent += new Date().getFullYear();
-        </script>
-      </div>
+    <main class="main-work-section">
+    </section>
+      <section class="portfolio">
+        <ul class="grid">
+          <li class="work-page-grid-item">
+            <figure>
+              <img src="assets/project-1/Innovation_Success_Cover-Grid.png" width="1920" height="1080" class="rounded-large" loading="lazy" alt="Describe the image and its purpose" />
+            </figure>
+            <a href="annual-report.html">
+              <div class="project-details-overlay overlay rounded-large centered-text">
+                <h2 class="work-grid-project-title">BC ELN Annual Report</h2>
+                <h4 class="work-grid-project-category">Illustration &amp; Graphic Design</h4>
+              </div>
+            </a>
+          </li>
+          <li class="work-page-grid-item ">
+              <figure>
+                <img src="assets/project-2/Service-Reports-Grid.png" width="1920" height="1080" class="rounded-large" loading="lazy" alt="Describe the image and its purpose" />
+              </figure>
+            <a href="project-2.html">
+              <div class="project-details-overlay overlay rounded-large centered-text">
+                <h2 class="work-grid-project-title">BC ELN Service Reports</h2>
+                <h4 class="work-grid-project-category">Graphic Design & Data Visualization</h4>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Bottom menu -->
+    <div id="bottomMenu" class="bottomMenu hide">
+      <a href="#">Back to top</a>
     </div>
-    <script src="./js/interactive-blobs.js"></script>
+
+    <!-- Shared footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Shared header and footer -->
+    <script>
+      fetch("includes/header-1.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header-placeholder").innerHTML = data;
+        });
+
+      fetch("includes/footer-1.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+          document.getElementById("copyright-years").textContent += new Date().getFullYear();
+        });
+    </script>
+
+    <script src="./js/bottom-menu.js" defer></script>
   </body>
 </html>

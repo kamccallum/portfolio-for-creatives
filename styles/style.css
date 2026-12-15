@@ -134,16 +134,16 @@
   --color-text-primary: #222;
   --color-text-secondary: #333;
   --color-accent-primary: #4056a1;
-  --color-accent-secondary: #A50F0E;
-  --color-overlay-primary: rgba(82, 0, 255, 0.5);
+  --color-accent-secondary: #D41F1E;
+  --color-overlay-primary: rgba(106, 27, 122, 0.5);
   --color-highlight: lemonchiffon;
   --color-hero-clean: #ffffff;
-  --color-fallback: #A50F0E; /* Fallback color for glitch effect on 404 page */
+  --color-fallback: #D41F1E; /* Fallback color for glitch effect on 404 page */
   /* Project Card Colours for work-titles-below.html */
-  --color-project-card-1: #A50F0E;
+  --color-project-card-1: #D41F1E;
   --color-project-card-2: #6A1B7A;
   --color-project-card-3: #4056a1;
-  --color-project-card-4: #A50F0E;
+  --color-project-card-4: #D41F1E;
   --color-project-card-5: #6A1B7A;
   --color-project-card-6: #4056a1;
   /* Backgrounds */
@@ -168,12 +168,12 @@
   --color-text-work-grid-title: #ffffff;
   /* Link States */
   --color-link: #4056a1;
-  --color-link-hover: #A50F0E;
+  --color-link-hover: #D41F1E;
   --color-link-visited: #4056a1;
   /* Navigation */
   --color-nav-link: #4056a1;
   --color-nav-link-hover: #321575;
-  --color-nav-link-secondary: #A50F0E;
+  --color-nav-link-secondary: #D41F1E;
   --color-nav-link-secondary-hover: #321575;
   --color-nav-arrow: #4056a1;
   --color-nav-arrow-hover: #000;
@@ -185,7 +185,7 @@
   --color-bg-sidebar-project: transparent;
   --color-bg-sidebar-work: #f5f5f5;
   --color-gradient-hero: linear-gradient(90deg, #ff00ff, #00ffff);
-  --color-gradient-project-details: linear-gradient(-225deg, #dae3ee 0%, #8fc9e8 50%, #4056a1 100%);
+  --color-gradient-project-details: linear-gradient(-225deg, #c3a4ca 0%, #8fc9e8 50%, #4056a1 100%);
   /* Special Elements */
   --color-icon-heart: darkred;
   --color-text-holding-footer: #f8f8ff;
