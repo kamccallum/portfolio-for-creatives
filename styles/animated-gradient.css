@@ -6,7 +6,7 @@
 /* ------------------------------------------------------------------- */
 
 :root {
-  --gradient: linear-gradient(45deg, #b4c7dc, #c1d1e2, #dae3ee, #f0e8f2, #d2bbd7, #d3bbd7);
+  --gradient: linear-gradient(45deg, #b4c7dc, #c1d1e2, #dae3ee, #d2bbd7, #d3bbd7, #f2bcbc, #E6CB5F);
 }
 .gradient-animation {
   background-size: 600%;
